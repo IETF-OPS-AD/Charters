@@ -9,9 +9,3 @@ Examples include advancing documents on the Standards Track, application stateme
 The WG is also responsible for developing and maintaining best practices and guidelines for Operations and Management considerations in IETF specifications. Likewise, the WG is responsible for specifying experimental mechanisms for publishing and maintaining YANG modules outside the RFC series. This work will not alter the Internet Standards Process (BCP 9). The WG may also develop guidance on when IPFIX Information Elements warrant specification in an RFC and when registration through IANA Expert Review is sufficient.
 
 The OPSAWG will undertake only work items that have been proven to have at least a reasonable level of interest from the operators, vendors, and user communities and have a committed number of editors and reviewers. It is not within the scope of the OPSAWG to pick up any failed work of other OPS WGs.
-
-
-## To Do
-
-* Clean-up current milestones
-* Add a milestone for T+/SSH.
