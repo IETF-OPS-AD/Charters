@@ -4,7 +4,7 @@
 
 DNS-related I-Ds that don't have an obvious WG which could adopt them can be submitted to the DNSOP WG for consideration. The DNSOP WG will advise whether to progress (or not) these I-Ds and will recommend a way to progress a proposal as appropriate. For instance, DNSOP may suggest the most suitable WG or recommend the chartering of a new WG.
 
-The DNSDISPATCH dispatch decisions can result neither in automatic adoption nor WG creation.
+The DNSDISPATCH dispatch decisions can result neither in automatic adoption nor automatic WG chartering.
 
 DNSDISPATCH should decline to provide a recommendation for documents that are not within scope.
 
