@@ -10,7 +10,7 @@ DNSDISPATCH should decline to provide a recommendation for documents that are no
 
 ## Venue
 
-DNSDISPATCH is traditionally held during plenary DNSOP sessions. However, the process can be run using dedicated virtual interims. The actual mode used for a given proposal is left to the DNSOP WG Chairs.
+DNSDISPATCH is traditionally held during plenary DNSOP sessions. However, the process can be run using dedicated virtual interims  or via the mailing list. The actual mode used for a given proposal is left to the DNSOP WG Chairs.
 
 ## Prerequisites
 
