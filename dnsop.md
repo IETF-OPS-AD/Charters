@@ -2,7 +2,7 @@ The Domain Name System Operations (DNSOP) WG defines and documents the deploymen
 
 * Maintenance of DNS terminology (Informational or BCP)
 * DNS applicability and integration (Informational or BCP)
-* DNS management and OAM mechanisms (Standards Track or BCP)
+* DNS operations & management mechanisms (Standards Track or BCP)
    - Automation mechanisms and recommendations, in general
    - YANG modules definition and maintenance
    - Testing (including probing) mechanisms that don't require protocol change
