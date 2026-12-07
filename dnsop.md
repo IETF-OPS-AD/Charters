@@ -1,4 +1,4 @@
-The Domain Name System Operations (DNSOP) WG defines and documents the deployment and operational considerations for the DNS protocol. The WG also provides guidance and elaborates best current practices for DNS deployment. These will be published as BCP or Informational RFCs. In addition, DNSOP WG is responsible for the following:
+The Domain Name System Operations (DNSOP) WG defines and documents the deployment and operational considerations for the DNS protocol. The WG also provides guidance and elaborates best current practices for DNS deployment. Also, DNSOP WG is responsible for the following:
 
 * Maintenance of DNS terminology (Informational or BCP)
 * DNS applicability and integration (Informational or BCP)
