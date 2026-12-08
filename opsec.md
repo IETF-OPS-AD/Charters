@@ -6,7 +6,10 @@ The OPSEC WG will document operational issues and best current practices with re
 
 The scope of the OPSEC WG includes the protection and secure operation of the forwarding, control, and management planes, and practices that support this. Documentation of operational issues, including those arising from the deployment, migration, coexistence, and deprecation of security mechanisms and protocols is in scope. Likewise, revision of existing operational security practices documents and proposals for new approaches and processes to solve operational challenges related to network security are in scope. The WG will also provide guidelines for covering security operations considerations.
 
-Operational network security topics that fall within the scope of other WGs should be addressed in those WGs. For example, BGPsec operational considerations are covered in IDR. SIDROPS is responsible for the maintenance and operational considerations of all Secure Inter-Domain Routing (SIDR) components, except BGPsec. Documenting the operational aspects of securing the Internet routing system other than SIDR belongs to GROW WG.
+Operational network security topics that fall within the scope of other WGs should be addressed in those WGs.
+In particular, operational considerations for IETF-developed protocols are out of scope for the OPSEC WG.
+They belong instead to the WGs responsible for developing those protocols, or to corresponding protocol-specific WGs in the OPS Area.
+For example, operational practices of (D)TLS use belong to the TLS WG. BGPsec operational considerations are covered in IDR. SIDROPS is responsible for the maintenance and operational considerations of all Secure Inter-Domain Routing (SIDR) components, except BGPsec. Documenting the operational aspects of securing the Internet routing system other than SIDR belongs to GROW WG.
 
 ## Method
 
