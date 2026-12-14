@@ -5,8 +5,8 @@ The Domain Name System Operations (DNSOP) WG defines and documents the deploymen
 * DNS operations & management mechanisms (Standards Track, Experimental, or BCP)
    - Automation mechanisms and recommendations, in general
    - YANG modules definition and maintenance
-   - Testing (including probing) mechanisms that don't require protocol change
-* Maintenance of these BCPs: 91, 123, 140, 152, 163, 207, 209, 219, 222, 231, 235, 236, 237, and 246.
+   - Testing (including probing) mechanisms that don't require DNS protocol change
+* Maintenance of BCPs 91, 123, 140, 152, 163, 207, 209, 219, 222, 231, 235, 236, 237, and 246.
 * Deprecation or recommendations of DNSSEC algorithms not requiring DNS protocol change (Standards Track, Experimental, or BCP)
 * Maintenance of Extended DNS Errors (EDEs) to comply with operational needs (Standards Track or Experimental)
 
