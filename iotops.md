@@ -17,7 +17,7 @@ provides IoT practitioners, operators, and other interested parties to engage in
 
 Likewise, IOTOPS welcomes presentations from IoT operators, including service providers, enterprises, and other organizations deploying or managing large-scale IoT systems, who wish to share operational experience, challenges, and lessons learned, as well as other work within scope for the working group.
 
-Revision, updates, and extensions to work from active WGs will be done in those WGs. IOTOPS maintains BRSKI, GRASP from ANIMA.
+Revision, updates, and extensions to work from active working groups will be done in those groups. IOTOPS maintains BRSKI and GRASP from the ANIMA working group.
 
 Where other new work may be needed, IOTOPS will help identify candidate venues within the IETF for their development.
 
