@@ -11,7 +11,7 @@ The Domain Name System Operations (DNSOP) WG defines and documents the deploymen
 
 DNSOP provides a venue for DNS operators and other interested parties to engage in discussions around the operational requirements of DNS and publish documents. Specifically, the WG welcomes insights from those who wish to share operational experience and challenges as well as discuss other DNS-related matters that are within scope of the WG.
 
-DNS-related I-Ds that do not have an obvious WG which could adopt them can be submitted to the DNSOP WG for consideration (DNSDISPATCH). The DNSOP WG will advise on the appropriate way to progress these I-Ds, for instance by suggesting the most suitable WG or recommending the chartering of a new WG.
+DNSOP also serves in a DNSDISPATCH role. As such, DNS-related I-Ds that do not have an obvious WG which could adopt them can be submitted to the DNSOP WG for consideration. The DNSOP WG will advise on the appropriate way to progress these I-Ds, for instance by suggesting the most suitable WG or recommending the chartering of a new WG.
 
 The WG will engage with relevant WGs and other appropriate organizations whenever collaboration is needed, especially for WG adoption and Last Calls.
 
