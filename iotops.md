@@ -45,5 +45,5 @@ IOTOPS is chartered with the following scope:
         + Remediation of broken devices
         + End of life management of devices
 
-    - Taking input and discussing issues related to IoT operational security.
+    - Providing guidance on IoT operational security.
     - Publishing operational practices and guidance.
